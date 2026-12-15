@@ -17,7 +17,7 @@ Thank you for your interest in contributing to **Orbia**! We are building the mo
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/orbia/orbia.git
+   git clone https://github.com/luiiz2/orbia.git
    cd orbia
    ```
 

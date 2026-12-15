@@ -3,8 +3,13 @@
   "version": "1.0.0",
   "description": "Orbia — Open-source, offline-first study platform for personal course libraries",
   "main": "./out/main/index.js",
-  "author": "Orbia Contributors",
-  "homepage": "https://github.com/orbia-app/orbia",
+  "author": "Luiz Artur",
+  "license": "MIT",
+  "homepage": "https://github.com/luiiz2/orbia",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luiiz2/orbia.git"
+  },
   "scripts": {
     "format": "prettier --write .",
     "lint": "eslint src",

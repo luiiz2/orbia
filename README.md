@@ -4,9 +4,9 @@
 > Transform disorganized folders of video lessons, PDFs, and course materials into a polished, distraction-free desktop study platform.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-emerald.svg)](<>)
-[![Privacy: Local--First](https://img.shields.io/badge/Privacy-100%25%20Local%20%26%20Offline-orange.svg)](<>)
-[![Telemetry: Zero](https://img.shields.io/badge/Telemetry-Zero-green.svg)](<>)
+[![Release: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-10b981.svg)](CHANGELOG.md)
+![Privacy: Local-First](https://img.shields.io/badge/Privacy-100%25%20Local%20%26%20Offline-orange.svg)
+![Telemetry: Zero](https://img.shields.io/badge/Telemetry-Zero-green.svg)
 
 ---
 
@@ -140,7 +140,7 @@ graph TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/orbia-app/orbia.git
+git clone https://github.com/luiiz2/orbia.git
 cd orbia
 
 # Install dependencies
