@@ -18,6 +18,16 @@ Most self-learners accumulate gigabytes of course materials: video lessons, lect
 
 ---
 
+## Interface Preview
+
+![Orbia — Library and Continue Studying](docs/images/01_biblioteca_home.png)
+
+| Course Curriculum & Attached Resources | Video Player, Chapters & Timestamped Notes |
+| :---: | :---: |
+| ![Orbia — Course Details and Modules](docs/images/02_curso_curriculo.png) | ![Orbia — Video Player and Study Sidebar](docs/images/03_player_anotacoes.png) |
+
+---
+
 ## ✨ Core Pillars & Features (v1.0.0)
 
 ### 🏛️ 1. Hybrid Study Vault Architecture
